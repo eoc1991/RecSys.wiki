@@ -4,8 +4,8 @@
    
 * [推荐系统的分类](http://onevcat.github.io/Kingfisher/) 
     * [协同过滤推荐](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-        *[基于用户的协同过滤](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-        *[基于物品的协同过滤](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+        * [基于用户的协同过滤](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+        * [基于物品的协同过滤](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [基于内容的推荐](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [推荐系统的缺陷](http://onevcat.github.io/Kingfisher/)
 
