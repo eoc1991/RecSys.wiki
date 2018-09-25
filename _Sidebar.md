@@ -8,7 +8,9 @@
         * [基于物品的协同过滤](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [基于内容的推荐](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [推荐系统的缺陷](http://onevcat.github.io/Kingfisher/)
-
+     * [冷启动](http://onevcat.github.io/Kingfisher/)
+     * [数据稀疏](http://onevcat.github.io/Kingfisher/)
+     * [长尾效应](http://onevcat.github.io/Kingfisher/)
 ## 推荐算法
 
 * [矩阵分解](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
