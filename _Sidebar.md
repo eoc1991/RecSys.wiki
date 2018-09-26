@@ -7,6 +7,7 @@
         * [基于用户的协同过滤](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
         * [基于物品的协同过滤](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [基于内容的推荐](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [基于专家的推荐](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [推荐系统的缺陷](http://onevcat.github.io/Kingfisher/)
      * [冷启动](http://onevcat.github.io/Kingfisher/)
      * [数据稀疏](http://onevcat.github.io/Kingfisher/)
@@ -14,7 +15,7 @@
 ## 推荐算法
 
 * [矩阵分解](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [自编码器](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 
 ## 论文
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
