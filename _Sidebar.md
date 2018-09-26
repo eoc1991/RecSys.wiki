@@ -1,8 +1,10 @@
 ## 推荐系统简介
 
-* [什么是推荐](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [什么是推荐系统](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [用户-物品矩阵](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
    * [显式反馈](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
    * [隐式反馈](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+
 * [推荐系统的分类](http://onevcat.github.io/Kingfisher/) 
     * [协同过滤推荐](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
         * [基于用户的协同过滤](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
