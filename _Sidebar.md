@@ -10,6 +10,7 @@
    * jaccard相似度
 * 推荐系统的分类
     * [协同过滤推荐](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+        * [评分矩阵填充](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
         * [基于用户的协同过滤](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
         * [基于物品的协同过滤](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [基于内容的推荐](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
