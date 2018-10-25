@@ -8,7 +8,7 @@
    * 余弦相似度
    * 皮尔逊相似度
    * jaccard相似度
-* [推荐系统的分类]
+* 推荐系统的分类
     * [协同过滤推荐](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
         * [基于用户的协同过滤](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
         * [基于物品的协同过滤](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
